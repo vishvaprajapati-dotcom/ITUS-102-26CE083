@@ -1,35 +1,43 @@
-<html>
+<!DOCTYPE html>
     <head>
-        <meta charset="UTF-8">
         <title>Registration form</title>
+        <meta charset="UTF-8">
     </head>
     <body>
-        
-            <h1><b>REGISTRATION FORM</b></h1>
-    <form>
-        <setwidth>
-            <lable for="email id">Email id:</lable>
-            <input type="email" id="email id" name="email id"><br>
-            <label for="password">password:</label>
-            <input type="password" id="password" name="password"><br>
+        <h1>REGISTRATION FORM</h1>
+        <form action="timetable.html" method="post">
+           <setfield>
+            <legend>registration</legend>
+            <lable for="email">user email id:</lable>
+            <input type="email" id="email" name="email" placeholder="enter your email id here"><br>
             <lable for="username">username:</lable>
-            <input type="textbox" id="username" name="username"><br>
-            <lable for="name">name:</lable>
-            <input type="textbox" id="name" name="name"><br>
+            <input type="textbox" id="username" name="username" placeholder="enter username"><br>
+            <lable for="password">password:</lable>
+            <input type="password" id="password" name="password"><br>
             <lable for="gender">gender:</lable>
             <input type="radio" id="gender" name="gender" value="m">male
-            <input type="radio" id="gender" name="gender" value="f" checked>female<br>
-            <lable for="city">city:</lable>
-            <select>
-                <option>--city--</option>
-                <option>surat</option>
-                <option>anand</option>
+            <input type="radio" id="gender" name="gender" value="f">female<br>
+            <lable for="branch">branch:</lable>
+            <select id="branch" name="branch">
+                <option>CE</option>
+                <option>CSE</option>
+                <option>IT</option>
+                <option>AI & ML</option>
+
+            </select><br>
+            <lable for="city">city</lable>
+            <select id="city" name="city">
                 <option>ahemdabad</option>
                 <option>rajkot</option>
+                <option>surat</option>
+                <option>baroda</option>
             </select><br>
-            <button type="submit" value="submit" name="submit">submit</button>
-            <button type="reset" value="reset" name="reset">reset</button>
-        </setwidth>
-    </form>
+            <button type="submit" name="submit" value="submit" >submit</button>
+            <button type="reset" name="reset" value="reset">reset</button>
+
+            
+           </setfield>
+
+        </form>
     </body>
 </html>
